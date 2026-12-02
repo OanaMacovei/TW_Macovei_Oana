@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        {% load static %}
+        <link rel="stylesheet" href="{% static 'CSS/joke_api.css' %}">
+        <title>Joke API</title>
+    </head>
+
+    <body>
+        <header>
+            <nav>
+            <ul>
+                <a href="{% url 'home' %}">Acasă</a>
+                <a href="{% url 'universities' %}">Facultati</a>
+                <a href="{% url 'galerie' %}">Galerie</a>
+                <a href="{% url 'chatbot' %}">ChatBot</a>
+                <a href="#">Logout</a>
+                <!-- Add all other pages from your menu -->
+            </ul>
+            </nav>
+        </header>
+
+        <main>
+            <h1>Search for a type of joke</h1>
+            <p>Search for "any", "programming", "misc", "pun", "spooky", "christmas"</p>
+            <!-- Search area -->
+            <form id="searchForm">
+                <input id="queryInput" type="text" placeholder="Search...">
+                <input id="amountInput" type="number" min="1" max="10" value="5" title="Number of jokes (1-10)">
+                <button id="searchBtn" type="submit">Search</button>
+            </form>
+
+            <!-- Status area -->
+            <p id="status" aria-live="polite"></p>
+
+            <!-- Results area -->
+            <div id="results"></div>
+        </main>
+
+        <footer></footer>
+        <script src="{% static 'JS/joke_api.js' %}"></script>
+    </body>
+</html>
