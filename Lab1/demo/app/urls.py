@@ -9,5 +9,6 @@ urlpatterns = [
     path('galerie/', views.galerie, name='galerie'),
     path('bootstrap-gallery/', views.bootstrap_gallery, name='bootstrap-gallery'),
     path('chatbot/', views.chatbot, name='chatbot'),
-    path('universities/', views.universities, name='universities')
+    path('universities/', views.universities, name='universities'),
+    path('joke-api/', views.joke_api, name='joke-api')
 ]

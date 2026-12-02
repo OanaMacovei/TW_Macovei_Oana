@@ -23,3 +23,6 @@ def chatbot(request):
 
 def universities(request):
     return render(request, "HTML/universities.html")
+
+def joke_api(request):
+    return render(request, "HTML/joke_api.html")
