@@ -1,0 +1,7 @@
+<h1>Delete Review</h1>
+<p>Are you sure you want to delete the review by {{ review.email }}?</p>
+<form method="post">
+    {% csrf_token %}
+    <button type="submit">Delete</button>
+</form>
+<a href="{% url 'home' %}">Cancel</a>
